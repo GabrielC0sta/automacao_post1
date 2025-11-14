@@ -1,0 +1,2 @@
+email_locator = locate_with(By.TAG_NAME, "input").above({By.ID: "password"})
+achar compos de escrita 
